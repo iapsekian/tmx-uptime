@@ -4,19 +4,19 @@
     "url": "https://www.teammax.cc",
     "icon": "https://icons.duckduckgo.com/ip3/www.teammax.cc.ico",
     "slug": "tmx-cm",
-    "status": "up",
+    "status": "down",
     "uptime": "99.64%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.42%",
-    "uptimeYear": "97.89%",
-    "time": 3475,
-    "timeDay": 2042,
-    "timeWeek": 1950,
-    "timeMonth": 2170,
-    "timeYear": 3825,
+    "uptimeYear": "97.90%",
+    "time": 3474,
+    "timeDay": 1309,
+    "timeWeek": 1778,
+    "timeMonth": 2124,
+    "timeYear": 3836,
     "dailyMinutesDown": {
-      "2026-03-17": 156,
+      "2026-03-17": 111,
       "2026-03-18": 99,
       "2026-03-19": 28,
       "2026-03-20": 51,
@@ -98,7 +98,8 @@
       "2026-11-10": 143,
       "2026-11-09": 257,
       "2026-11-13": 42,
-      "2026-11-12": 250
+      "2026-11-12": 250,
+      "2026-12-07": 0
     }
   },
   {
@@ -116,7 +117,7 @@
     "timeDay": 763,
     "timeWeek": 547,
     "timeMonth": 458,
-    "timeYear": 494,
+    "timeYear": 495,
     "dailyMinutesDown": {
       "2026-01-08": 18,
       "2026-01-19": 16,
